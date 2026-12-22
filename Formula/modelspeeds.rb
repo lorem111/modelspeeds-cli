@@ -2,7 +2,7 @@ class Modelspeeds < Formula
   desc "Zero-dependency CLI to query live LLM TTFT, throughput, pricing, and value rankings from modelspeeds.com"
   homepage "https://modelspeeds.com"
   url "https://github.com/lorem111/modelspeeds-cli/archive/refs/tags/v1.0.0.tar.gz"
-  sha256 "PLACEHOLDER_UPDATE_AFTER_TAG_V1_0_0"
+  sha256 "cf19f37b81dc9f6e411a04d9c91211b5ba2301d8b3f9cf6eb3e58d0da0ffd311"
   license "MIT"
   head "https://github.com/lorem111/modelspeeds-cli.git", branch: "main"
 
