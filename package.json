@@ -1,0 +1,46 @@
+{
+  "name": "modelspeeds-cli",
+  "version": "1.0.0",
+  "description": "Zero-dependency CLI to query live LLM TTFT, throughput, pricing, and value rankings from modelspeeds.com",
+  "type": "module",
+  "bin": {
+    "modelspeeds": "./bin/modelspeeds.mjs"
+  },
+  "exports": {
+    ".": "./bin/modelspeeds.mjs"
+  },
+  "files": [
+    "bin/modelspeeds.mjs",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "scripts": {
+    "test": "node --test test/cli.test.mjs",
+    "start": "node bin/modelspeeds.mjs"
+  },
+  "keywords": [
+    "llm",
+    "cli",
+    "openrouter",
+    "benchmark",
+    "ttft",
+    "throughput",
+    "pricing",
+    "modelspeeds",
+    "ai",
+    "developer-tools"
+  ],
+  "author": "lorem111",
+  "license": "MIT",
+  "homepage": "https://modelspeeds.com",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/lorem111/modelspeeds-cli.git"
+  },
+  "bugs": {
+    "url": "https://github.com/lorem111/modelspeeds-cli/issues"
+  }
+}

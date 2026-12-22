@@ -1,0 +1,38 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "modelspeeds-cli"
+version = "1.0.0"
+description = "Zero-dependency CLI to query live LLM TTFT, throughput, pricing, and value rankings from modelspeeds.com"
+readme = "README.md"
+license = { text = "MIT" }
+authors = [{ name = "lorem111" }]
+requires-python = ">=3.9"
+dependencies = []
+keywords = ["llm", "cli", "openrouter", "benchmark", "ttft", "throughput", "pricing", "modelspeeds", "ai"]
+classifiers = [
+  "Development Status :: 5 - Production/Stable",
+  "Environment :: Console",
+  "Intended Audience :: Developers",
+  "License :: OSI Approved :: MIT License",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.9",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Topic :: Software Development :: Libraries",
+  "Topic :: Utilities",
+]
+
+[project.urls]
+Homepage = "https://modelspeeds.com"
+Repository = "https://github.com/lorem111/modelspeeds-cli"
+Issues = "https://github.com/lorem111/modelspeeds-cli/issues"
+
+[project.scripts]
+modelspeeds = "modelspeeds:main"
+
+[tool.setuptools]
+py-modules = ["modelspeeds"]
